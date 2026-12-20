@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k1105"
+secret: "nmm2dsr0"
+owner:
+  username: "126R082"
+  id: 337918686
+  accepted_at: "2026-12-20T10:45:47Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task1105-file_text_max"
+  branch: "main"
